@@ -1,3 +1,4 @@
+import './Habilidades.css'
 import { habilidades } from "../../dados";
 
 function Habilidades(){
@@ -10,7 +11,7 @@ function Habilidades(){
 
 
     return(
-        <div id="habilidades">
+        <section id="habilidades">
             <h2>Minhas habilidades</h2>
 
             {grupos.map((grupo) => {
@@ -30,7 +31,7 @@ function Habilidades(){
                     </div>
                 )
             })}
-        </div>    
+        </section>    
     )
     
 }

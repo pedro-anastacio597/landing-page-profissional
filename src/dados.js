@@ -13,7 +13,7 @@ export const servicos = [
 
     {
         id: 3,
-        nome: "cricção de sites",
+        nome: "criação de sites",
         descricao: "Criamos sites modernos e funcionais, desde páginas profissionais até sistemas web, com um visual agradável e adaptado para funcionar bem em computadores e celulares."
     },
 
@@ -39,7 +39,7 @@ export const projetos = [
         id: 2,
         nome: "Achados e perdidos",
         imagem: "/imagens/achadoseperdidos.png",
-        descricao: "Aplicação para armazenar objetos perdios",
+        descricao: "Aplicação para armazenar objetos perdidos",
         tecnologias: ["React", "CSS"],
         github: "https://github.com/pedro-anastacio597/Achados-e-perdidos",
         deploy: ""
@@ -48,7 +48,7 @@ export const projetos = [
     {
         id: 3,
         nome: "Calculadora de juros",
-        imagem: "imagens/calculadoradejuros.png",
+        imagem: "/imagens/calculadoradejuros.png",
         descricao: "Aplicação React para calcular juros simples e composto durante o período de pagamento",
         tecnologias: ["React", "CSS"],
         github: "https://github.com/pedro-anastacio597/Calculadora-de-juros-react",
@@ -89,19 +89,19 @@ export const habilidades = [
     },
 
     {
-        id: 2,
+        id: 3,
         nome: "HTML",
         grupo: "desenvolvimento",
     },
 
     {
-        id: 3,
+        id: 4,
         nome: "React",
         grupo: "desenvolvimento",
     },
 
     {
-        id: 4,
+        id: 5,
         nome: "CSS",
         grupo: "desenvolvimento",
     },
@@ -133,7 +133,7 @@ export const habilidades = [
     {
         id: 2,
         nome: "GitHub",
-        grupo: "ferraments",
+        grupo: "ferramentas",
     },
 
     {
@@ -207,7 +207,7 @@ export const trajetoria = [
 export const sobremim = [
     {
         id: 1,
-        paragrafo: "Me chamo Pedro Anastácio Nascimento Silva, tenho 17 anos, moro na cidade de Rafael Fernandes. Sou tencnico de informática do terceiro ano, com experiência nas linguagens de JavaScipit, Python, HTML, CSS e React; também sou programador full-stack. Possuo como objetivo uma bolsa de desenvolvimento web"
+        paragrafo: "Me chamo Pedro Anastácio Nascimento Silva, tenho 17 anos, moro na cidade de Rafael Fernandes. Sou técnico de informática do terceiro ano, com experiência nas linguagens de JavaScipit, Python, HTML, CSS e React; também sou programador full-stack. Possuo como objetivo uma bolsa de desenvolvimento web"
     }
 ]
 

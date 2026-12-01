@@ -1,0 +1,4 @@
+#trajetoria { padding: 75px 24px; text-align: center; }
+#trajetoria > div { max-width: 650px; margin: 16px auto; padding: 22px 25px; border-left: 5px solid #1769aa; border-radius: 0 10px 10px 0; background: #fff; box-shadow: 0 4px 16px #173b630d; text-align: left; }
+#trajetoria h3 { color: #1769aa; margin-bottom: 5px; }
+#trajetoria h4 { margin-bottom: 7px; text-transform: capitalize; }

@@ -1,20 +1,19 @@
-import { Link } from "react-router-dom"
 import { home } from "../../dados";
+import './Home.css'
 
 function Home(){
-    <div id="inicio">
-        <h1>Meu perfil</h1>
-
-        {home.map((h) =>{
-            return(
+    return (
+        <section id="inicio">
+            <h1>Meu perfil</h1>
+            {home.map((h) => (
                 <div key={h.id}>
-                    <p>Nome: {h.nome}</p>
-                    <p>Título profissional: {h.tituloprofissional}</p>
+                    <p className="nome-destaque">{h.nome}</p>
+                    <p className="titulo-profissional">{h.tituloprofissional}</p>
                     <p>{h.frase}</p>
                 </div>
-            )
-        })}
-    </div>
+            ))}
+        </section>
+    )
 }
 
 export default Home;

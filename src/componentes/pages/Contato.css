@@ -1,0 +1,5 @@
+#contato { padding: 75px 24px; text-align: center; background: #eaf2fb; }
+#contato .contato-item { max-width: 520px; margin: 0 auto; padding: 26px; border-radius: 12px; background: #fff; box-shadow: 0 5px 18px #173b630d; }
+#contato h3 { margin: 14px 0 3px; font-size: 1rem; }
+#contato h3:first-child { margin-top: 0; }
+#contato a { overflow-wrap: anywhere; }

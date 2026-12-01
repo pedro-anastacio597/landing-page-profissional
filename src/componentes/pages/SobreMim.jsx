@@ -1,8 +1,10 @@
+import './SobreMim.css'
 import { sobremim } from "../../dados";
 
 function SobreMim(){
     return(
-    <div id="sobremim">
+    <section id="sobremim">
+        <h2>Sobre mim</h2>
         {sobremim.map((s) => {
             return(
                 <p key={s.id}>
@@ -11,7 +13,7 @@ function SobreMim(){
             )
         })}
         
-    </div>
+    </section>
     )
 }
 

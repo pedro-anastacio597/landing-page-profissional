@@ -1,0 +1,5 @@
+#inicio { min-height: 390px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 85px 24px; text-align: center; background: linear-gradient(135deg, #e8f2fc, #f7faff); }
+#inicio h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin-bottom: 22px; }
+#inicio p { margin: 6px 0; }
+#inicio .nome-destaque { color: #173b63; font-size: 1.35rem; font-weight: 700; }
+#inicio .titulo-profissional { color: #1769aa; font-size: 1.1rem; font-weight: 600; }

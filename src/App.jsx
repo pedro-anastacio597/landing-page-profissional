@@ -14,7 +14,7 @@ function App() {
     <div>
       <Cabecalho/>
 
-      <div>
+      <main className="conteudo-principal">
         <Home/>
         <SobreMim />
         <Servicos />
@@ -22,7 +22,7 @@ function App() {
         <Projetos />
         <Trajetoria />
         <Contato />
-      </div>
+      </main>
 
       <Rodape/>
     </div>

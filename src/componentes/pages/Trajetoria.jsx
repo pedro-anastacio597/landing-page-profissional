@@ -1,8 +1,9 @@
+import './Trajetoria.css'
 import { trajetoria } from "../../dados";
 
 function Trajetoria(){
     return(
-        <div id="trajetoria">
+        <section id="trajetoria">
             <h2>Minha trajetória</h2>
 
             {trajetoria.map((t) =>{
@@ -16,7 +17,7 @@ function Trajetoria(){
                     </div>
                 )
             })}
-        </div>
+        </section>
     )
 }
 

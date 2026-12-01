@@ -1,20 +1,22 @@
+import './Contato.css'
 import { contato } from "../../dados";
 
 function Contato(){
-    return(
-        <div id="contato">
+    return (
+        <section id="contato">
             <h2>Contato</h2>
-
-            <h3>Email</h3>
-            <a href={contato.email}>{contato.email}</a>
-
-            <h3>LinkdIn</h3>
-            <a href={contato.linkdin}>{contato.linkdin}</a>
-
-            <h3>GitHub</h3>
-            <a href={contato.github}>{contato.github}</a>
-        </div>
-    )    
+            {contato.map((item) => (
+                <div className="contato-item" key={item.id}>
+                    <h3>Email</h3>
+                    <a href={`mailto:${item.email}`}>{item.email}</a>
+                    <h3>LinkedIn</h3>
+                    <a href={item.linkdin.startsWith('http') ? item.linkdin : `https://${item.linkdin}`} target="_blank" rel="noreferrer">Meu LinkedIn</a>
+                    <h3>GitHub</h3>
+                    <a href={item.github} target="_blank" rel="noreferrer">Meu GitHub</a>
+                </div>
+            ))}
+        </section>
+    )
 }
 
 export default Contato;
